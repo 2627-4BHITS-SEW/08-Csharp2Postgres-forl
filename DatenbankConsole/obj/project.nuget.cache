@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "NTsuVtCP7/8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\forst\\Programme schule\\4. Klasse\\docker\\DatenbankConsole\\DatenbankConsole.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\forst\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.0\\microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\forst\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\11.0.0\\microsoft.extensions.logging.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\forst\\.nuget\\packages\\npgsql\\11.0.0\\npgsql.11.0.0.nupkg.sha512",
+    "C:\\Users\\forst\\.nuget\\packages\\system.diagnostics.diagnosticsource\\11.0.0\\system.diagnostics.diagnosticsource.11.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
